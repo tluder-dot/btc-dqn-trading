@@ -1,6 +1,6 @@
 # Deep Reinforcement Learning for BTC/USDT Hourly Trading
 
-Final project for *Intermediate Deep Learning: Deep Reinforcement Learning* (Albert School / Mines Paris PSL).
+Final project for *Deep Learning: Deep Reinforcement Learning* (Albert School / Mines Paris PSL).
 A Deep Q-Network agent, implemented from scratch in PyTorch in the style of the course labs, trades BTC/USDT on hourly candles in [Gym Trading Env](https://gym-trading-env.readthedocs.io). Fourteen experiments later, the final agent is an ensemble of 20 DQN networks that trades short-term mean reversion.
 
 ## TL;DR
